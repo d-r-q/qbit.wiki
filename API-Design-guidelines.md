@@ -21,9 +21,49 @@ Keep API surface as small as possible.
 
 Anything you publish can be used against you
 
+## Minimally complete
+
+Each API element should be backed by well-reasoned use case
+
+### Rationale
+
+* Anything you publish can be used against you
+* Anything published should be maintained for all life span of qbit
+
 ##  Separate API from SPI
 
 Each API element should be either defensed from subclassing/implementation or designed for it.
 
 ### Rationale
+
 API and SPI have different evolution modes. For API addition of methods is allowed, but removal is prohibited. For SPI the rules is reversed.
+
+## Discoverability
+
+User should be able to find out how to perform given task without reading documentation.
+
+### Rationale
+
+It increases convenience and ease of use of qbit
+
+## Defense from misuse
+
+### Rationale
+
+It decreases annoyance of users
+
+### Tips
+#### Prefer enums to booleans in params to defense from misuse and improve code readability.
+
+## Consistancy
+
+API classes, methods params and properties should be named and behave consistently with each other.
+
+### Rationale
+
+It increases convenience and ease of use of qbit and decreases annoyance of users
+
+### Tips
+#### Use exact same name for same things
+#### Use same order of same parameters in different methods
+#### Consistently use funs and val props
