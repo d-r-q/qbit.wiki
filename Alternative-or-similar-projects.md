@@ -5,3 +5,4 @@
 5. Mentat - https://github.com/mozilla/mentat
 6. GUN - https://gun.eco/
 7. Room - https://developer.android.com/topic/libraries/architecture/room
+8. kwery - https://github.com/andrewoma/kwery
