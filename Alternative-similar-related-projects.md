@@ -11,3 +11,4 @@
 11. datascript - https://github.com/tonsky/datascript
 12. photon - https://github.com/molcikas/photon
 13. flatbuffers - https://github.com/google/flatbuffers
+14. mnesia - https://erlang.org/doc/man/mnesia.html
