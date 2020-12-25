@@ -12,3 +12,6 @@
 12. photon - https://github.com/molcikas/photon
 13. flatbuffers - https://github.com/google/flatbuffers
 14. mnesia - https://erlang.org/doc/man/mnesia.html
+15. automerge - https://github.com/automerge/automerge
+16. ron - https://replicated.cc/
+17. SwarmDb - https://replicated.cc/swarm/
